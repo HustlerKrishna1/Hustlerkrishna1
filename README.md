@@ -38,7 +38,7 @@ class Krishna:
     roles     = ["Ai Consultant helping businesses in revenue generation", "Automation Freak"]
     currently = "Training models that don't overfit… mostly 😅"
     building  = ["Generative AI pipelines",
-                 "Intelligent web apps",
+                 "Intelligent Revenue generation Systems",
                  "Voice AI agents"]
     collab    = "Anything that makes machines smarter"
     belief    = "Failure makes you stronger — you can never lose 🔥"
