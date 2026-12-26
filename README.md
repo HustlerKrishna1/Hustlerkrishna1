@@ -35,8 +35,7 @@
 ```python
 class Krishna:
     codename  = "HustlerKrishna1"
-    roles     = ["ML Engineer", "AI Architect",
-                 "Full-Stack Dev", "Automation Freak"]
+    roles     = ["Ai Consultant helping businesses in revenue generation", "Automation Freak"]
     currently = "Training models that don't overfit… mostly 😅"
     building  = ["Generative AI pipelines",
                  "Intelligent web apps",
